@@ -37,7 +37,7 @@
                         </manifest>
                     </archive>
                 </configuration>
-            </plugin>
+            </plugin>mm
         </plugins>
     </build>
 </project>
